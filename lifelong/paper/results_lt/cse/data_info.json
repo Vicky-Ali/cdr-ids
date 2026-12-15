@@ -1,0 +1,87 @@
+{
+ "source_day": "Wednesday-14-02-2018",
+ "epochs": [
+  "Thursday-15-02-2018",
+  "Friday-16-02-2018",
+  "Tuesday-20-02-2018",
+  "Wednesday-21-02-2018",
+  "Thursday-22-02-2018",
+  "Friday-23-02-2018",
+  "Wednesday-28-02-2018",
+  "Thursday-01-03-2018",
+  "Friday-02-03-2018"
+ ],
+ "n_mem": 40000,
+ "n_srccal": 10000,
+ "benign_per_epoch": {
+  "Thursday-15-02-2018": 267712,
+  "Friday-16-02-2018": 274077,
+  "Tuesday-20-02-2018": 289284,
+  "Wednesday-21-02-2018": 292808,
+  "Thursday-22-02-2018": 302729,
+  "Friday-23-02-2018": 298950,
+  "Wednesday-28-02-2018": 325931,
+  "Thursday-01-03-2018": 326262,
+  "Friday-02-03-2018": 308228
+ },
+ "attack_per_epoch": {
+  "Thursday-15-02-2018": 31050,
+  "Friday-16-02-2018": 30122,
+  "Tuesday-20-02-2018": 30841,
+  "Wednesday-21-02-2018": 31577,
+  "Thursday-22-02-2018": 125,
+  "Friday-23-02-2018": 158,
+  "Wednesday-28-02-2018": 30150,
+  "Thursday-01-03-2018": 29956,
+  "Friday-02-03-2018": 30024
+ },
+ "span_h": {
+  "Thursday-15-02-2018": 12.845815864139134,
+  "Friday-16-02-2018": 9.807521329720815,
+  "Tuesday-20-02-2018": 12.092103708717557,
+  "Wednesday-21-02-2018": 12.131579761902492,
+  "Thursday-22-02-2018": 12.174618167148695,
+  "Friday-23-02-2018": 11.411483056412802,
+  "Wednesday-28-02-2018": 12.704307791325782,
+  "Thursday-01-03-2018": 11.39899832116233,
+  "Friday-02-03-2018": 11.8517545602719
+ },
+ "dropped_outside_main_block": {
+  "Thursday-15-02-2018": {
+   "benign": 0,
+   "attack": 0
+  },
+  "Friday-16-02-2018": {
+   "benign": 0,
+   "attack": 0
+  },
+  "Tuesday-20-02-2018": {
+   "benign": 0,
+   "attack": 0
+  },
+  "Wednesday-21-02-2018": {
+   "benign": 0,
+   "attack": 0
+  },
+  "Thursday-22-02-2018": {
+   "benign": 0,
+   "attack": 0
+  },
+  "Friday-23-02-2018": {
+   "benign": 107,
+   "attack": 0
+  },
+  "Wednesday-28-02-2018": {
+   "benign": 0,
+   "attack": 0
+  },
+  "Thursday-01-03-2018": {
+   "benign": 0,
+   "attack": 0
+  },
+  "Friday-02-03-2018": {
+   "benign": 0,
+   "attack": 0
+  }
+ }
+}

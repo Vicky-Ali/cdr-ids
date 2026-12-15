@@ -1,0 +1,322 @@
+{
+ "epoch_hours": 24.0,
+ "start_hour": 8.0,
+ "epochs": [
+  {
+   "k": 0,
+   "start": "2017-03-15 08:00:00",
+   "benign": 122678,
+   "attacks": 3367,
+   "classes": {
+    "portScan": 1896,
+    "dos": 1471
+   },
+   "file": "e00_2017-03-15T08"
+  },
+  {
+   "k": 1,
+   "start": "2017-03-16 08:00:00",
+   "benign": 136834,
+   "attacks": 6621,
+   "classes": {
+    "portScan": 5427,
+    "pingScan": 824,
+    "dos": 370
+   },
+   "file": "e01_2017-03-16T08"
+  },
+  {
+   "k": 2,
+   "start": "2017-03-17 08:00:00",
+   "benign": 118096,
+   "attacks": 9951,
+   "classes": {
+    "dos": 5701,
+    "portScan": 4186,
+    "pingScan": 64
+   },
+   "file": "e02_2017-03-17T08"
+  },
+  {
+   "k": 3,
+   "start": "2017-03-18 08:00:00",
+   "benign": 26765,
+   "attacks": 0,
+   "classes": {},
+   "file": "e03_2017-03-18T08"
+  },
+  {
+   "k": 4,
+   "start": "2017-03-19 08:00:00",
+   "benign": 20674,
+   "attacks": 0,
+   "classes": {},
+   "file": "e04_2017-03-19T08"
+  },
+  {
+   "k": 5,
+   "start": "2017-03-20 08:00:00",
+   "benign": 133494,
+   "attacks": 9516,
+   "classes": {
+    "portScan": 3795,
+    "dos": 3391,
+    "bruteForce": 1262,
+    "pingScan": 1068
+   },
+   "file": "e05_2017-03-20T08"
+  },
+  {
+   "k": 6,
+   "start": "2017-03-21 08:00:00",
+   "benign": 139207,
+   "attacks": 8429,
+   "classes": {
+    "portScan": 4666,
+    "dos": 1996,
+    "pingScan": 1403,
+    "bruteForce": 364
+   },
+   "file": "e06_2017-03-21T08"
+  },
+  {
+   "k": 7,
+   "start": "2017-03-22 08:00:00",
+   "benign": 181955,
+   "attacks": 0,
+   "classes": {},
+   "file": "e07_2017-03-22T08"
+  },
+  {
+   "k": 8,
+   "start": "2017-03-23 08:00:00",
+   "benign": 142565,
+   "attacks": 11538,
+   "classes": {
+    "dos": 5922,
+    "portScan": 5616
+   },
+   "file": "e08_2017-03-23T08"
+  },
+  {
+   "k": 9,
+   "start": "2017-03-24 08:00:00",
+   "benign": 167058,
+   "attacks": 17454,
+   "classes": {
+    "dos": 11367,
+    "bruteForce": 3126,
+    "pingScan": 1639,
+    "portScan": 1322
+   },
+   "file": "e09_2017-03-24T08"
+  },
+  {
+   "k": 10,
+   "start": "2017-03-25 08:00:00",
+   "benign": 36113,
+   "attacks": 0,
+   "classes": {},
+   "file": "e10_2017-03-25T08"
+  },
+  {
+   "k": 11,
+   "start": "2017-03-26 08:00:00",
+   "benign": 22183,
+   "attacks": 0,
+   "classes": {},
+   "file": "e11_2017-03-26T08"
+  },
+  {
+   "k": 12,
+   "start": "2017-03-27 08:00:00",
+   "benign": 144770,
+   "attacks": 2228,
+   "classes": {
+    "portScan": 1496,
+    "pingScan": 732
+   },
+   "file": "e12_2017-03-27T08"
+  },
+  {
+   "k": 13,
+   "start": "2017-03-28 08:00:00",
+   "benign": 136498,
+   "attacks": 1280,
+   "classes": {
+    "portScan": 680,
+    "pingScan": 360,
+    "bruteForce": 240
+   },
+   "file": "e13_2017-03-28T08"
+  },
+  {
+   "k": 14,
+   "start": "2017-03-29 08:00:00",
+   "benign": 0,
+   "attacks": 0,
+   "classes": {},
+   "skipped": "benign < 5000"
+  },
+  {
+   "k": 15,
+   "start": "2017-03-30 08:00:00",
+   "benign": 0,
+   "attacks": 0,
+   "classes": {},
+   "skipped": "benign < 5000"
+  },
+  {
+   "k": 16,
+   "start": "2017-03-31 08:00:00",
+   "benign": 0,
+   "attacks": 0,
+   "classes": {},
+   "skipped": "benign < 5000"
+  },
+  {
+   "k": 17,
+   "start": "2017-04-01 08:00:00",
+   "benign": 0,
+   "attacks": 0,
+   "classes": {},
+   "skipped": "benign < 5000"
+  },
+  {
+   "k": 18,
+   "start": "2017-04-02 08:00:00",
+   "benign": 0,
+   "attacks": 0,
+   "classes": {},
+   "skipped": "benign < 5000"
+  },
+  {
+   "k": 19,
+   "start": "2017-04-03 08:00:00",
+   "benign": 0,
+   "attacks": 0,
+   "classes": {},
+   "skipped": "benign < 5000"
+  },
+  {
+   "k": 20,
+   "start": "2017-04-04 08:00:00",
+   "benign": 12929,
+   "attacks": 0,
+   "classes": {},
+   "skipped": "partial (data start after epoch start)"
+  },
+  {
+   "k": 21,
+   "start": "2017-04-05 08:00:00",
+   "benign": 125195,
+   "attacks": 0,
+   "classes": {},
+   "file": "e14_2017-04-05T08"
+  },
+  {
+   "k": 22,
+   "start": "2017-04-06 08:00:00",
+   "benign": 117349,
+   "attacks": 0,
+   "classes": {},
+   "file": "e15_2017-04-06T08"
+  },
+  {
+   "k": 23,
+   "start": "2017-04-07 08:00:00",
+   "benign": 120300,
+   "attacks": 0,
+   "classes": {},
+   "file": "e16_2017-04-07T08"
+  },
+  {
+   "k": 24,
+   "start": "2017-04-08 08:00:00",
+   "benign": 31040,
+   "attacks": 0,
+   "classes": {},
+   "file": "e17_2017-04-08T08"
+  },
+  {
+   "k": 25,
+   "start": "2017-04-09 08:00:00",
+   "benign": 26930,
+   "attacks": 0,
+   "classes": {},
+   "file": "e18_2017-04-09T08"
+  },
+  {
+   "k": 26,
+   "start": "2017-04-10 08:00:00",
+   "benign": 110029,
+   "attacks": 0,
+   "classes": {},
+   "file": "e19_2017-04-10T08"
+  },
+  {
+   "k": 27,
+   "start": "2017-04-11 08:00:00",
+   "benign": 105781,
+   "attacks": 0,
+   "classes": {},
+   "file": "e20_2017-04-11T08"
+  },
+  {
+   "k": 28,
+   "start": "2017-04-12 08:00:00",
+   "benign": 127692,
+   "attacks": 0,
+   "classes": {},
+   "file": "e21_2017-04-12T08"
+  },
+  {
+   "k": 29,
+   "start": "2017-04-13 08:00:00",
+   "benign": 100602,
+   "attacks": 0,
+   "classes": {},
+   "file": "e22_2017-04-13T08"
+  },
+  {
+   "k": 30,
+   "start": "2017-04-14 08:00:00",
+   "benign": 112311,
+   "attacks": 0,
+   "classes": {},
+   "file": "e23_2017-04-14T08"
+  },
+  {
+   "k": 31,
+   "start": "2017-04-15 08:00:00",
+   "benign": 33734,
+   "attacks": 0,
+   "classes": {},
+   "file": "e24_2017-04-15T08"
+  },
+  {
+   "k": 32,
+   "start": "2017-04-16 08:00:00",
+   "benign": 34389,
+   "attacks": 0,
+   "classes": {},
+   "file": "e25_2017-04-16T08"
+  },
+  {
+   "k": 33,
+   "start": "2017-04-17 08:00:00",
+   "benign": 103998,
+   "attacks": 0,
+   "classes": {},
+   "file": "e26_2017-04-17T08"
+  },
+  {
+   "k": 34,
+   "start": "2017-04-18 08:00:00",
+   "benign": 91399,
+   "attacks": 0,
+   "classes": {},
+   "skipped": "partial (data end before epoch end)"
+  }
+ ]
+}

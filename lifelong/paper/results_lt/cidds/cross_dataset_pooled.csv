@@ -1,0 +1,17 @@
+dataset,method,protocol,cells,pooled_fw,cells_point_gt_delta,cells_holm_sig,max_fw
+CSE-CIC-IDS2018,L5 CP-K,random,12,0.056666666666666664,2,0,0.14
+CSE-CIC-IDS2018,L5 CP-K,window,36,0.08777777777777777,12,3,0.46
+CSE-CIC-IDS2018,L6 CP-any,random,12,0.06166666666666667,0,0,0.1
+CSE-CIC-IDS2018,L6 CP-any,window,36,0.056666666666666664,5,0,0.24
+CIDDS-001 daily,L5 CP-K,random,12,0.05,1,0,0.12
+CIDDS-001 daily,L5 CP-K,window,24,0.31416666666666665,15,9,1.0
+CIDDS-001 daily,L6 CP-any,random,12,0.075,3,0,0.14
+CIDDS-001 daily,L6 CP-any,window,24,0.275,13,10,1.0
+CIDDS-001 weekly,L5 CP-K,random,9,0.08,3,0,0.14
+CIDDS-001 weekly,L5 CP-K,window,9,0.25555555555555554,9,4,0.54
+CIDDS-001 weekly,L6 CP-any,random,9,0.07111111111111111,2,0,0.14
+CIDDS-001 weekly,L6 CP-any,window,9,0.19333333333333333,6,3,0.38
+CIDDS-001 weekly (keep-partial),L5 CP-K,random,9,0.06222222222222222,1,0,0.12
+CIDDS-001 weekly (keep-partial),L5 CP-K,window,9,0.19555555555555557,7,1,0.46
+CIDDS-001 weekly (keep-partial),L6 CP-any,random,9,0.07555555555555556,2,0,0.16
+CIDDS-001 weekly (keep-partial),L6 CP-any,window,9,0.19333333333333333,6,3,0.38

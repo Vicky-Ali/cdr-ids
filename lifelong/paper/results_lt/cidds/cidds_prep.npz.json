@@ -1,0 +1,125 @@
+{
+ "zip": "/data/PyCharmMiscProject/raw/cidds001/CIDDS-001.zip",
+ "members": [
+  "CIDDS-001/traffic/OpenStack/CIDDS-001-internal-week1.csv",
+  "CIDDS-001/traffic/OpenStack/CIDDS-001-internal-week2.csv",
+  "CIDDS-001/traffic/OpenStack/CIDDS-001-internal-week3.csv",
+  "CIDDS-001/traffic/OpenStack/CIDDS-001-internal-week4.csv"
+ ],
+ "p_benign": 0.1,
+ "attack_cap": 30000,
+ "class_counts": {
+  "normal": 28051906,
+  "attacker": 1656605,
+  "victim": 1579422
+ },
+ "attack_counts": {
+  "dos": 2959027,
+  "portScan": 265918,
+  "pingScan": 6090,
+  "bruteForce": 4992
+ },
+ "columns": {
+  "CIDDS-001/traffic/OpenStack/CIDDS-001-internal-week1.csv": {
+   "date": "Date first seen",
+   "duration": "Duration",
+   "proto": "Proto",
+   "packets": "Packets",
+   "bytes": "Bytes",
+   "flows": "Flows",
+   "flags": "Flags",
+   "tos": "Tos",
+   "class": "class",
+   "attacktype": "attackType"
+  },
+  "CIDDS-001/traffic/OpenStack/CIDDS-001-internal-week2.csv": {
+   "date": "Date first seen",
+   "duration": "Duration",
+   "proto": "Proto",
+   "packets": "Packets",
+   "bytes": "Bytes",
+   "flows": "Flows",
+   "flags": "Flags",
+   "tos": "Tos",
+   "class": "class",
+   "attacktype": "attackType"
+  },
+  "CIDDS-001/traffic/OpenStack/CIDDS-001-internal-week3.csv": {
+   "date": "Date first seen",
+   "duration": "Duration",
+   "proto": "Proto",
+   "packets": "Packets",
+   "bytes": "Bytes",
+   "flows": "Flows",
+   "flags": "Flags",
+   "tos": "Tos",
+   "class": "class",
+   "attacktype": "attackType"
+  },
+  "CIDDS-001/traffic/OpenStack/CIDDS-001-internal-week4.csv": {
+   "date": "Date first seen",
+   "duration": "Duration",
+   "proto": "Proto",
+   "packets": "Packets",
+   "bytes": "Bytes",
+   "flows": "Flows",
+   "flags": "Flags",
+   "tos": "Tos",
+   "class": "class",
+   "attacktype": "attackType"
+  }
+ },
+ "benign_kept": 2806965,
+ "attack_kept": 71145,
+ "bad_timestamps": 0,
+ "first": "2017-03-15 00:01:16.552000046",
+ "last": "2017-04-18 23:59:25.384999990",
+ "benign_per_day": {
+  "2017-03-15 Wed": 134145,
+  "2017-03-16 Thu": 135311,
+  "2017-03-17 Fri": 128842,
+  "2017-03-18 Sat": 28133,
+  "2017-03-19 Sun": 12565,
+  "2017-03-20 Mon": 130763,
+  "2017-03-21 Tue": 131240,
+  "2017-03-22 Wed": 154790,
+  "2017-03-23 Thu": 179132,
+  "2017-03-24 Fri": 173283,
+  "2017-03-25 Sat": 38447,
+  "2017-03-26 Sun": 17342,
+  "2017-03-27 Mon": 142606,
+  "2017-03-28 Tue": 146688,
+  "2017-04-05 Wed": 127566,
+  "2017-04-06 Thu": 117213,
+  "2017-04-07 Fri": 125506,
+  "2017-04-08 Sat": 31903,
+  "2017-04-09 Sun": 19801,
+  "2017-04-10 Mon": 106740,
+  "2017-04-11 Tue": 106860,
+  "2017-04-12 Wed": 130322,
+  "2017-04-13 Thu": 98952,
+  "2017-04-14 Fri": 117084,
+  "2017-04-15 Sat": 34984,
+  "2017-04-16 Sun": 28016,
+  "2017-04-17 Mon": 103250,
+  "2017-04-18 Tue": 105481
+ },
+ "attack_per_day": {
+  "2017-03-15 Wed": 3689,
+  "2017-03-16 Thu": 7060,
+  "2017-03-17 Fri": 9951,
+  "2017-03-20 Mon": 9064,
+  "2017-03-21 Tue": 8881,
+  "2017-03-23 Thu": 11538,
+  "2017-03-24 Fri": 17454,
+  "2017-03-27 Mon": 1604,
+  "2017-03-28 Tue": 1904
+ },
+ "attack_kept_per_class": {
+  "dos": 30218,
+  "portScan": 29845,
+  "pingScan": 6090,
+  "bruteForce": 4992
+ },
+ "seconds": 114
+}

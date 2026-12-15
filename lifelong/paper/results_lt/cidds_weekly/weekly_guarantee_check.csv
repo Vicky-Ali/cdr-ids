@@ -1,0 +1,17 @@
+study,method,protocol,cells,cells_point_gt_delta,cells_p_lt_005,cells_holm_lt_005,max_fw,pooled_k,pooled_n,pooled_fw
+weekly,L4 CP-const,random,9,7,3,1,0.24,72,450,0.16
+weekly,L4 CP-const,window,9,9,9,9,0.64,173,450,0.3844444444444444
+weekly,L5 CP-K,random,9,3,0,0,0.14,36,450,0.08
+weekly,L5 CP-K,window,9,9,6,4,0.54,115,450,0.25555555555555554
+weekly,L6 CP-any,random,9,2,0,0,0.14,32,450,0.07111111111111111
+weekly,L6 CP-any,window,9,6,5,3,0.38,87,450,0.19333333333333333
+weekly,L7 recal-any,random,9,1,0,0,0.14,31,450,0.06888888888888889
+weekly,L7 recal-any,window,9,4,1,0,0.24,47,450,0.10444444444444445
+weekly_kp,L4 CP-const,random,9,9,6,2,0.3,94,450,0.2088888888888889
+weekly_kp,L4 CP-const,window,9,9,9,9,0.64,192,450,0.4266666666666667
+weekly_kp,L5 CP-K,random,9,1,0,0,0.12,28,450,0.06222222222222222
+weekly_kp,L5 CP-K,window,9,7,4,1,0.46,88,450,0.19555555555555557
+weekly_kp,L6 CP-any,random,9,2,0,0,0.16,34,450,0.07555555555555556
+weekly_kp,L6 CP-any,window,9,6,5,3,0.38,87,450,0.19333333333333333
+weekly_kp,L7 recal-any,random,9,1,0,0,0.16,32,450,0.07111111111111111
+weekly_kp,L7 recal-any,window,9,4,1,0,0.24,48,450,0.10666666666666667

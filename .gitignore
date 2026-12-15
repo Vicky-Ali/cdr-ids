@@ -1,0 +1,10 @@
+
+# lifelong study: prepared data, run outputs and regenerated paper files
+lifelong/*/data/
+lifelong/*/results/
+lifelong/*/logs/
+lifelong/*/reports/
+lifelong/paper/tables/
+lifelong/paper/figures/
+lifelong/paper/numbers_lt.*
+__pycache__/

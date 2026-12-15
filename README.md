@@ -1,7 +1,8 @@
 # Calibrate, Don't Retrain (cdr-ids)
 
-Core implementation of the method in the paper **"Calibrate, Don't Retrain: Training-Free Adaptation with Guaranteed
-Alert Budgets for Intrusion Detection under Normality Shift"** .
+Code of the paper **"Certified Alert Budgets for Cloud Intrusion Detection under Normality Shift: Training-Free
+Adaptation from a Single Change to Lifelong Redeployment"** (S. W. Ali and I. A. Shah). The `cdr` package implements
+the single-change method; the `lifelong/` folder holds the repeated-change (lifelong) study on two clouds.
 
 When an anomaly-based intrusion detector moves to a new deployment, benign behaviour changes and the alert budget
 (the share of benign traffic that raises alerts) silently breaks. For nearest-neighbour detectors we adapt without
@@ -24,6 +25,7 @@ the calibration sample has at least m_min = ceil(ln delta / ln(1 - alpha)) units
 | `cdr/metrics.py` | FPR, TPR, F1, AUROC and exceedance with Clopper-Pearson confidence intervals |
 | `example.py` | a minimal, runnable example on synthetic data |
 | `tests/` | unit tests (pytest) |
+| `lifelong/` | lifelong study: anytime Clopper-Pearson schedule over repeated changes, time-ordered experiments on CSE-CIC-IDS2018 (AWS) and CIDDS-001 (OpenStack), and the scripts that rebuild the paper's numbers and figures (see `lifelong/README.md`) |
 
 ## Installation
 
@@ -49,18 +51,27 @@ alarms = det.score(X_new) > thr                                              # P
 `cp_threshold` works on the scores of any detector (higher = more anomalous), so the recalibration step can also be
 used with other scorers; memory insertion is specific to memory-based (kNN) detectors.
 
+## Repeated changes (lifelong guarantee)
+
+If the deployment changes again and again, certifying every change at the same `delta` lets the chance that *some*
+change breaks the budget grow with the number of changes. The anytime schedule `delta_i = 6 delta / (pi^2 i^2)` keeps
+P(any epoch has FPR > alpha) <= delta for any number of changes. See `lifelong/README.md` for the code and the
+commands that reproduce the time-ordered experiments.
+
 ## Datasets used in the paper
 
-The paper evaluates the method on 5G-NIDD (base-station shift,
-<https://ieee-dataport.org/node/10203>), CSE-CIC-IDS2018 (corrected release,
-<https://intrusion-detection.distrinet-research.be/CNS2022/>) and CAShift (<https://github.com/fish98/CAShift>).
+Single change: 5G-NIDD (base-station shift, <https://ieee-dataport.org/node/10203>), CSE-CIC-IDS2018 (corrected
+release, <https://intrusion-detection.distrinet-research.be/CNS2022/>) and CAShift (<https://github.com/fish98/CAShift>).
+Repeated changes, in time order: CSE-CIC-IDS2018 (public cloud, AWS) and CIDDS-001 (private cloud, OpenStack).
 
 ## Citation
 
 ```bibtex
-@article{ali2026calibrate,
-  title   = {Calibrate, Don't Retrain: Training-Free Adaptation with Guaranteed Alert Budgets for Intrusion
-             Detection under Normality Shift},
+@article{ali2026certified,
+  author  = {Ali, Syed Waqas and Shah, Ibrar Ali},
+  title   = {Certified Alert Budgets for Cloud Intrusion Detection under Normality Shift: Training-Free Adaptation
+             from a Single Change to Lifelong Redeployment},
+  note    = {Under review},
 }
 
 

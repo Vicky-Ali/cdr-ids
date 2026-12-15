@@ -1,0 +1,9 @@
+week,attackType,attacker,victim
+week1,bruteForce,1131,495
+week1,dos,625943,626184
+week1,pingScan,2382,977
+week1,portScan,116774,66737
+week2,bruteForce,2946,420
+week2,dos,854274,852626
+week2,pingScan,1752,979
+week2,portScan,51403,31004

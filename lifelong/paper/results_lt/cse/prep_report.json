@@ -1,0 +1,235 @@
+{
+ "zip": "/data/PyCharmMiscProject/raw/cse2018_improved/CSECICIDS2018_improved.zip",
+ "p_benign": 0.05,
+ "attack_cap": 30000,
+ "days": {
+  "Wednesday-14-02-2018": {
+   "member": "Wednesday-14-02-2018.csv",
+   "label_counts": {
+    "BENIGN": 5610799,
+    "FTP-BruteForce - Attempted": 193354,
+    "SSH-BruteForce": 94197
+   },
+   "benign_kept": 279656,
+   "attack_kept": 30010,
+   "attack_kept_per_class": {
+    "SSH-BruteForce": 30010
+   },
+   "n_features": 81,
+   "ts_on_file_date_benign": 0.9997890265182939,
+   "ts_on_file_date_attack": 1.0,
+   "benign_time_span_h": 12.321810858050982,
+   "benign_first": "2018-02-14 12:28:11.977792978",
+   "benign_last": "2018-02-15 00:47:30.496881962",
+   "seconds": 95
+  },
+  "Thursday-15-02-2018": {
+   "member": "Thursday-15-02-2018.csv",
+   "label_counts": {
+    "BENIGN": 5372471,
+    "DoS GoldenEye": 22560,
+    "DoS Slowloris": 8490,
+    "DoS GoldenEye - Attempted": 4301,
+    "DoS Slowloris - Attempted": 2280
+   },
+   "benign_kept": 267712,
+   "attack_kept": 31050,
+   "attack_kept_per_class": {
+    "DoS GoldenEye": 22560,
+    "DoS Slowloris": 8490
+   },
+   "n_features": 81,
+   "ts_on_file_date_benign": 0.9994509024623476,
+   "ts_on_file_date_attack": 1.0,
+   "benign_time_span_h": 12.845815864139134,
+   "benign_first": "2018-02-15 12:23:18.541463137",
+   "benign_last": "2018-02-16 01:14:03.478574038",
+   "seconds": 88
+  },
+  "Friday-16-02-2018": {
+   "member": "Friday-16-02-2018.csv",
+   "label_counts": {
+    "BENIGN": 5481500,
+    "DoS Hulk": 1803160,
+    "FTP-BruteForce - Attempted": 105520,
+    "DoS Hulk - Attempted": 86
+   },
+   "benign_kept": 274077,
+   "attack_kept": 30122,
+   "attack_kept_per_class": {
+    "DoS Hulk": 30122
+   },
+   "n_features": 81,
+   "ts_on_file_date_benign": 1.0,
+   "ts_on_file_date_attack": 1.0,
+   "benign_time_span_h": 9.807521329720815,
+   "benign_first": "2018-02-16 12:26:55.181876898",
+   "benign_last": "2018-02-16 22:15:22.258663892",
+   "seconds": 120
+  },
+  "Tuesday-20-02-2018": {
+   "member": "Tuesday-20-02-2018.csv",
+   "label_counts": {
+    "BENIGN": 5764497,
+    "DDoS-LOIC-HTTP": 289328,
+    "DDoS-LOIC-UDP": 797,
+    "DDoS-LOIC-UDP - Attempted": 80
+   },
+   "benign_kept": 289284,
+   "attack_kept": 30841,
+   "attack_kept_per_class": {
+    "DDoS-LOIC-HTTP": 30044,
+    "DDoS-LOIC-UDP": 797
+   },
+   "n_features": 81,
+   "ts_on_file_date_benign": 0.9998755548181026,
+   "ts_on_file_date_attack": 1.0,
+   "benign_time_span_h": 12.092103708717557,
+   "benign_first": "2018-02-20 12:28:04.657117844",
+   "benign_last": "2018-02-21 00:33:36.230469227",
+   "seconds": 100
+  },
+  "Wednesday-21-02-2018": {
+   "member": "Wednesday-21-02-2018.csv",
+   "label_counts": {
+    "BENIGN": 5878399,
+    "DDoS-HOIC": 1082293,
+    "DDoS-LOIC-UDP": 1730,
+    "DDoS-LOIC-UDP - Attempted": 171
+   },
+   "benign_kept": 292808,
+   "attack_kept": 31577,
+   "attack_kept_per_class": {
+    "DDoS-HOIC": 29847,
+    "DDoS-LOIC-UDP": 1730
+   },
+   "n_features": 81,
+   "ts_on_file_date_benign": 0.9999282806480697,
+   "ts_on_file_date_attack": 1.0,
+   "benign_time_span_h": 12.131579761902492,
+   "benign_first": "2018-02-21 12:28:23.236052036",
+   "benign_last": "2018-02-22 00:36:16.923194885",
+   "seconds": 114
+  },
+  "Thursday-22-02-2018": {
+   "member": "Thursday-22-02-2018.csv",
+   "label_counts": {
+    "BENIGN": 6070945,
+    "Web Attack - Brute Force - Attempted": 76,
+    "Web Attack - Brute Force": 69,
+    "Web Attack - XSS": 40,
+    "Web Attack - SQL": 16,
+    "Web Attack - SQL - Attempted": 4,
+    "Web Attack - XSS - Attempted": 3
+   },
+   "benign_kept": 302729,
+   "attack_kept": 125,
+   "attack_kept_per_class": {
+    "Web Attack - Brute Force": 69,
+    "Web Attack - XSS": 40,
+    "Web Attack - SQL": 16
+   },
+   "n_features": 81,
+   "ts_on_file_date_benign": 0.9999603605865311,
+   "ts_on_file_date_attack": 1.0,
+   "benign_time_span_h": 12.174618167148695,
+   "benign_first": "2018-02-22 12:22:03.057968140",
+   "benign_last": "2018-02-23 00:32:31.683369875",
+   "seconds": 101
+  },
+  "Friday-23-02-2018": {
+   "member": "Friday-23-02-2018.csv",
+   "label_counts": {
+    "BENIGN": 5976251,
+    "Web Attack - XSS": 73,
+    "Web Attack - Brute Force": 62,
+    "Web Attack - Brute Force - Attempted": 61,
+    "Web Attack - SQL": 23,
+    "Web Attack - SQL - Attempted": 10,
+    "Web Attack - XSS - Attempted": 1
+   },
+   "benign_kept": 299057,
+   "attack_kept": 158,
+   "attack_kept_per_class": {
+    "Web Attack - XSS": 73,
+    "Web Attack - Brute Force": 62,
+    "Web Attack - SQL": 23
+   },
+   "n_features": 81,
+   "ts_on_file_date_benign": 0.999642208675938,
+   "ts_on_file_date_attack": 1.0,
+   "benign_time_span_h": 58.370212731427614,
+   "benign_first": "2018-02-21 13:17:29.487673998",
+   "benign_last": "2018-02-23 23:39:42.253507137",
+   "seconds": 99
+  },
+  "Wednesday-28-02-2018": {
+   "member": "Wednesday-28-02-2018.csv",
+   "label_counts": {
+    "BENIGN": 6518882,
+    "Infiltration - NMAP Portscan": 49740,
+    "Infiltration - Dropbox Download": 46,
+    "Infiltration - Communication Victim Attacker": 43,
+    "Infiltration - Dropbox Download - Attempted": 15
+   },
+   "benign_kept": 325931,
+   "attack_kept": 30150,
+   "attack_kept_per_class": {
+    "Infiltration - NMAP Portscan": 30061,
+    "Infiltration - Dropbox Download": 46,
+    "Infiltration - Communication Victim Attacker": 43
+   },
+   "n_features": 81,
+   "ts_on_file_date_benign": 0.9995888700369097,
+   "ts_on_file_date_attack": 1.0,
+   "benign_time_span_h": 12.704307791325782,
+   "benign_first": "2018-02-28 12:20:51.546112061",
+   "benign_last": "2018-03-01 01:03:07.054160833",
+   "seconds": 110
+  },
+  "Thursday-01-03-2018": {
+   "member": "Thursday-01-03-2018.csv",
+   "label_counts": {
+    "BENIGN": 6511554,
+    "Infiltration - NMAP Portscan": 39634,
+    "Infiltration - Communication Victim Attacker": 161,
+    "Infiltration - Dropbox Download": 39,
+    "Infiltration - Dropbox Download - Attempted": 13
+   },
+   "benign_kept": 326262,
+   "attack_kept": 29956,
+   "attack_kept_per_class": {
+    "Infiltration - NMAP Portscan": 29756,
+    "Infiltration - Communication Victim Attacker": 161,
+    "Infiltration - Dropbox Download": 39
+   },
+   "n_features": 81,
+   "ts_on_file_date_benign": 1.0,
+   "ts_on_file_date_attack": 1.0,
+   "benign_time_span_h": 11.39899832116233,
+   "benign_first": "2018-03-01 12:15:30.217118979",
+   "benign_last": "2018-03-01 23:39:26.611075163",
+   "seconds": 110
+  },
+  "Friday-02-03-2018": {
+   "member": "Friday-02-03-2018.csv",
+   "label_counts": {
+    "BENIGN": 6168188,
+    "Botnet Ares": 142921,
+    "Botnet Ares - Attempted": 262
+   },
+   "benign_kept": 308228,
+   "attack_kept": 30024,
+   "attack_kept_per_class": {
+    "Botnet Ares": 30024
+   },
+   "n_features": 81,
+   "ts_on_file_date_benign": 0.9998118276081343,
+   "ts_on_file_date_attack": 1.0,
+   "benign_time_span_h": 11.8517545602719,
+   "benign_first": "2018-03-02 12:46:26.996802092",
+   "benign_last": "2018-03-03 00:37:33.313219070",
+   "seconds": 106
+  }
+ }
+}
